@@ -6,6 +6,8 @@ public class Main {
 
         // Call the static method using the class name
         System.out.println("a * b =" + Operation.multiplication(a, b));
+	System.out.println("a - b =" + Operation.soustraction(a, b));
+	System.out.println("a * b =" + Operation.addition(a, b));
     }
 }
 
